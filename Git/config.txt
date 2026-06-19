@@ -1,0 +1,19 @@
+CLICKHOUSE_HOST = 'clickhouse.lab.karpov.courses'
+CLICKHOUSE_PORT = 9000
+CLICKHOUSE_USER = 'your_username'
+CLICKHOUSE_PASSWORD = 'your_password'
+CLICKHOUSE_DATABASE = 'your_database'
+
+# AWS/S3 настройки
+AWS_ACCESS_KEY = 'YOUR_ACCESS_KEY'
+AWS_SECRET_KEY = 'YOUR_SECRET_KEY'
+S3_ENDPOINT_URL = 'https://storage.yandexcloud.net'
+S3_BUCKET = 'kc-hardda-projects'
+S3_PREFIX = 'your_login/project/flat_table/'
+
+# Spark настройки
+SPARK_MASTER_URL = 'spark://your-spark-master:7077'
+SPARK_APP_NAME = 'FinalProject'
+
+# Параметры проекта
+LOGIN = 'your_login'
